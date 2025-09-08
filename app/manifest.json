@@ -1,0 +1,66 @@
+
+{
+  "name": "Sistema de Plantões - Imobtur",
+  "short_name": "Plantões Imobtur",
+  "description": "Sistema de gestão de plantões e escalas para corretores da Imobtur",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1f2937",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "categories": ["business", "productivity"],
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "https://static.readdy.ai/image/7ea2e021b47bb80226742cc0b90b5fe7/b316883658ca56d25366a835166e1d7d.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://static.readdy.ai/image/7ea2e021b47bb80226742cc0b90b5fe7/b316883658ca56d25366a835166e1d7d.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://static.readdy.ai/image/7ea2e021b47bb80226742cc0b90b5fe7/b316883658ca56d25366a835166e1d7d.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Ver Plantões",
+      "short_name": "Plantões",
+      "description": "Visualizar escala de plantões atual",
+      "url": "/?view=schedule",
+      "icons": [
+        {
+          "src": "https://static.readdy.ai/image/7ea2e021b47bb80226742cc0b90b5fe7/b316883658ca56d25366a835166e1d7d.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Notificações",
+      "short_name": "Notificações",
+      "description": "Ver solicitações e notificações",
+      "url": "/?view=notifications",
+      "icons": [
+        {
+          "src": "https://static.readdy.ai/image/7ea2e021b47bb80226742cc0b90b5fe7/b316883658ca56d25366a835166e1d7d.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ],
+  "scope": "/",
+  "prefer_related_applications": false,
+  "related_applications": [],
+  "display_override": ["window-controls-overlay", "standalone"],
+  "edge_side_panel": {
+    "preferred_width": 480
+  }
+}
